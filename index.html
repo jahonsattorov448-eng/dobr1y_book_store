@@ -1,0 +1,164 @@
+<html>
+    <head>
+        <title>dobr1y</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+    <body>
+ <div class="container">
+        <nav class="sidebar">
+            <div class="logo">
+                <i class="fas fa-book-open"></i>
+                <span>ReadApp</span>
+            </div>
+            
+            <div class="search-box">
+                <input type="text" placeholder="Search book name, author, edition...">
+                <i class="fas fa-search"></i>
+            </div>
+            
+            <ul class="nav-items">
+                <li class="nav-item active">
+                    <a href="#"><i class="fas fa-heart"></i> Reading</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-bookmark"></i> Bookmarks</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-clock"></i> History</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-bookmark"></i> Saved</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                </li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <section class="welcome-section">
+                <div class="welcome-content">
+                    <div class="welcome-text">
+                        <h1>Happy reading,<br>Harvey</h1>
+                        <p>Wow! you've delved deep into the wizarding world's secrets. Harry's parents died in deep, looks like there's more mystery there yet. Get ready to read more!</p>
+                        <button class="start-reading-btn">Start reading →</button>
+                    </div>
+                    <div class="book-preview">
+                        <img src="alexandra-fuller-4RNLzJzEMMs-unsplash.jpg" alt="Current Book">
+                    </div>
+                </div>
+            </section>
+
+            <div class="content-grid">
+                <div class="left-column">
+                    <section class="section">
+                        <h2 class="section-title">Popular Now</h2>
+                        <div class="books-grid">
+                            <div class="book-card">
+                                <img src="anna" alt="The World of Ice and Fire" class="book-cover">
+                                <div class="book-title">The World of Ice and Fire</div>
+                                <div class="book-card">
+                                </div>
+                            </div>
+                            <div class="book-card">
+                                <img src="dana-ward-6JffLQi_XqY-unsplash.jpg" alt="Fantastic Beasts" class="book-cover">
+                                <div class="book-title">Fantastic Beasts</div>
+                                <div class="book-subtitle">Volume II</div>
+                            </div>
+                            <div class="book-card">
+                                <img src="gulfer-ergin-LUGuCtvlk1Q-unsplash.jpg" alt="Game of Thrones" class="book-cover">
+                                <div class="book-title">Game of Thrones</div>
+                                <div class="book-subtitle">Volume III</div>
+                            </div>
+                            <div class="book-card">
+                                <img src="hans-jurgen-weinhardt-FZ5nx86tP2U-unsplash.jpg" alt="The Wise Man's Fear" class="book-cover">
+                                <div class="book-title">The Wise Man's Fear</div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="section">
+                        <h2 class="section-title">New Series Collection</h2>
+                        <div class="books-grid">
+                            <div class="book-card">
+                                <img src="olena-bohovyk-Ft_Wn-K5YH8-unsplash.jpg" alt="Legend Series" class="book-cover">
+                                <div class="book-title">A Legend of Ice and Fire: The Ice Horse</div>
+                                <div class="book-subtitle">6 chapters each vol</div>
+                            </div>
+                            <div class="book-card">
+                                <img src="patrick-tomasso-Oaqk7qqNh_c-unsplash.jpg" alt="Volume 2" class="book-cover">
+                                <div class="book-title">2 Vol</div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="right-column">
+                    <section class="current-reading">
+                        <div class="current-book">
+                            <img src="prateek-katyal-_YzGQvASeMk-unsplash.jpg" alt="Harry Potter">
+                            <div class="current-book-info">
+                                <h3>The Chamber of Secrets</h3>
+                                <p>154 / 300 pages</p>
+                                <div class="progress-bar">
+                                    <div class="progress-fill"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <p style="font-size: 12px; color: #6c757d;">Harry as he returns to Hogwarts school of witchcraft and wizardry for his 2nd year, only to discover that...</p>
+                    </section>
+
+                    <section class="calendar">
+                        <div class="calendar-header">
+                            <h3>Schedule Reading</h3>
+                            <div>
+                                <button class="calendar-nav"><i class="fas fa-chevron-left"></i></button>
+                                <button class="calendar-nav"><i class="fas fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                        <div class="calendar-grid">
+                            <div class="calendar-day">Sun</div>
+                            <div class="calendar-day">Mon</div>
+                            <div class="calendar-day">Tue</div>
+                            <div class="calendar-day">Wed</div>
+                            <div class="calendar-day">Thu</div>
+                            <div class="calendar-day">Fri</div>
+                            <div class="calendar-day">Sat</div>
+                            <div class="calendar-day" style="color: #dc3545;">11</div>
+                            <div class="calendar-day">12</div>
+                            <div class="calendar-day">13</div>
+                            <div class="calendar-day today">14</div>
+                            <div class="calendar-day">15</div>
+                            <div class="calendar-day">16</div>
+                            <div class="calendar-day">17</div>
+                        </div>
+                    </section>
+
+                    <section class="friends-section">
+                        <h3 style="margin-bottom: 16px; font-size: 16px;">Reader Friends</h3>
+                        <div class="friend">
+                            <img src="susan-q-yin-2JIvboGLeho-unsplash.jpg" alt="Roberto" class="friend-avatar">
+                            <div class="friend-info">
+                                <h4>Roberto Jordan</h4>
+                                <p>What a delightful and magical chapter it is! It indeed transports readers to the wizarding world.</p>
+                                <p style="color: #dc3545; font-size: 11px;">✓ Chapter Five: Diagon Alley</p>
+                            </div>
+                            <div class="friend-time">2 min ago</div>
+                        </div>
+                        <div class="friend">
+                            <img src="zach-plank-Vpz_i_tpPiM-unsplash.jpg" alt="Anna" class="friend-avatar">
+                            <div class="friend-info">
+                                <h4>Anna Henry</h4>
+                                <p>I finished reading the chapter last night</p>
+                            </div>
+                            <div class="friend-time">5 min ago</div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+    </body>
+</html>
